@@ -1,0 +1,5 @@
+<map id="NumericalTTT_Board::is_draw" name="NumericalTTT_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for draw." alt="" coords="199,5,344,48"/>
+<area shape="rect" id="Node000002" href="$class_numerical_t_t_t___board.html#a3f86e364d1855e5f9db238b4b49e4eea" title="Checks if game is over." alt="" coords="5,5,151,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,27,151,29,151,24,186,26"/>
+</map>

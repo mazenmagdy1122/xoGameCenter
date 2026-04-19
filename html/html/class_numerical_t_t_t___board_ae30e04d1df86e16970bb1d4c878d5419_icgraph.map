@@ -1,0 +1,8 @@
+<map id="NumericalTTT_Board::is_win" name="NumericalTTT_Board::is_win">
+<area shape="rect" id="Node000001" title="Checks if any line sums to 15." alt="" coords="392,5,537,48"/>
+<area shape="rect" id="Node000002" href="$class_numerical_t_t_t___board.html#a3f86e364d1855e5f9db238b4b49e4eea" title="Checks if game is over." alt="" coords="5,5,151,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="374,24,344,25,199,25,152,27,151,21,199,20,344,20,379,23"/>
+<area shape="rect" id="Node000003" href="$class_numerical_t_t_t___board.html#addfbf5e3b69f2b4c4019f6e9a4b04460" title="Checks for draw." alt="" coords="199,35,344,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="379,40,345,48,344,42,374,40"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="181,43,151,40,151,35,186,42"/>
+</map>

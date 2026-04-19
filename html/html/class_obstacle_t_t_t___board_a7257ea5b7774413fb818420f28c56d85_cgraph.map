@@ -1,0 +1,7 @@
+<map id="ObstacleTTT_Board::is_draw" name="ObstacleTTT_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for draw (full board)." alt="" coords="5,5,152,48"/>
+<area shape="rect" id="Node000002" href="$class_obstacle_t_t_t___board.html#aa6ddc189fe7c6f5830a9a1090f71b373" title="Checks for 4&#45;in&#45;a&#45;row winning condition." alt="" coords="200,5,346,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,24,187,26,182,27,152,29"/>
+<area shape="rect" id="Node000003" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="394,13,527,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="346,24,381,27,376,27,346,29"/>
+</map>

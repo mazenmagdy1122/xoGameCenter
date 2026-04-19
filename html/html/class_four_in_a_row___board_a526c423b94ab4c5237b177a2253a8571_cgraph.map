@@ -1,0 +1,10 @@
+<map id="FourInARow_Board::game_is_over" name="FourInARow_Board::game_is_over">
+<area shape="rect" id="Node000001" title="Checks if game is over." alt="" coords="5,23,181,65"/>
+<area shape="rect" id="Node000002" href="$class_four_in_a_row___board.html#af7adcf2ff0fbdd80c6229d8d1220d217" title="Checks for a draw (full board)." alt="" coords="229,5,417,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,32,216,30,210,31,181,37"/>
+<area shape="rect" id="Node000003" href="$class_four_in_a_row___board.html#ae40adfd3103adcc7d776e81b7ceea4b6" title="Checks for 4 consecutive symbols." alt="" coords="465,31,645,57"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="181,41,450,41,449,47,181,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="418,26,452,33,447,32,418,32"/>
+<area shape="rect" id="Node000004" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="693,31,827,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="646,41,680,44,675,44,646,47"/>
+</map>

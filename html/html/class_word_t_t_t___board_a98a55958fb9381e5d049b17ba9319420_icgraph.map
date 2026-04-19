@@ -1,0 +1,5 @@
+<map id="WordTTT_Board::get_dictionary" name="WordTTT_Board::get_dictionary">
+<area shape="rect" id="Node000001" title="Getter for dictionary (used by AI)." alt="" coords="215,5,357,48"/>
+<area shape="rect" id="Node000002" href="$class_word_t_t_t___u_i.html#ad9259f913cd660f0b7238ec1fec58da9" title="Ask the user (or AI) to make a move." alt="" coords="5,13,167,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,27,167,29,167,24,202,26"/>
+</map>

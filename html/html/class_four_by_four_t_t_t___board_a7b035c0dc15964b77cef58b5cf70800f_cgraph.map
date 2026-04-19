@@ -1,0 +1,7 @@
+<map id="FourByFourTTT_Board::game_is_over" name="FourByFourTTT_Board::game_is_over">
+<area shape="rect" id="Node000001" title="Checks if game is over." alt="" coords="5,5,160,48"/>
+<area shape="rect" id="Node000002" href="$class_four_by_four_t_t_t___board.html#abe284b3e781052eb20c1734cd1df6b7f" title="Checks if a player has aligned 3 tokens." alt="" coords="208,5,362,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,24,195,26,190,27,160,29"/>
+<area shape="rect" id="Node000003" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="410,13,543,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="362,24,397,27,392,27,363,29"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="FiveByFiveTTT_Board::is_lose" name="FiveByFiveTTT_Board::is_lose">
+<area shape="rect" id="Node000001" title="Checks if the player has lost." alt="" coords="5,5,158,48"/>
+<area shape="rect" id="Node000002" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="206,13,339,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,24,193,26,187,27,158,29"/>
+</map>

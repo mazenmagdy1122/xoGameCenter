@@ -1,0 +1,5 @@
+<map id="NumericalTTT_UI" name="NumericalTTT_UI">
+<area shape="rect" id="Node000001" title="UI for Numerical Tic&#45;Tac&#45;Toe." alt="" coords="5,80,131,107"/>
+<area shape="rect" id="Node000002" href="$class_u_i.html" title=" " alt="" coords="26,5,110,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,46,71,80,65,79,66,50"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="InfinityTTT_Board::game_is_over" name="InfinityTTT_Board::game_is_over">
+<area shape="rect" id="Node000001" title="Checks if game is over (only via win)." alt="" coords="5,5,139,48"/>
+<area shape="rect" id="Node000002" href="$class_infinity_t_t_t___board.html#aeae4c146631493ee5e08ffbc5fba21aa" title="Checks for 3&#45;in&#45;a&#45;row." alt="" coords="187,5,320,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,24,174,26,169,27,139,29"/>
+<area shape="rect" id="Node000003" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="368,13,501,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="320,24,355,27,350,27,320,29"/>
+</map>

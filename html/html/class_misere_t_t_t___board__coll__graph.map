@@ -1,0 +1,5 @@
+<map id="MisereTTT_Board" name="MisereTTT_Board">
+<area shape="rect" id="Node000001" title="Represents a 3x3 board where getting 3&#45;in&#45;a&#45;row causes you to LOSE." alt="" coords="5,80,131,107"/>
+<area shape="rect" id="Node000002" href="$class_board.html" title=" " alt="" coords="16,5,120,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,46,71,80,65,79,66,50"/>
+</map>

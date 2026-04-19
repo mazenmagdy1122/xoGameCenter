@@ -1,0 +1,9 @@
+<map id="PyramidTTT_Board::update_board" name="PyramidTTT_Board::update_board">
+<area shape="rect" id="Node000001" title="Updates board (checks if position is valid in pyramid)." alt="" coords="5,48,187,91"/>
+<area shape="rect" id="Node000002" href="$class_move.html#a595bf740852c05a1cb425ef2640fd4ff" title="Get the move symbol." alt="" coords="235,5,363,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,45,231,35,226,37,185,50"/>
+<area shape="rect" id="Node000003" href="$class_move.html#a9d4f543a81e361f872d37bcfb64d5b55" title="Get row index." alt="" coords="252,56,346,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,67,239,69,234,70,187,72"/>
+<area shape="rect" id="Node000004" href="$class_move.html#a96469802a55c9083a1e93c7edec8a00c" title="Get column index." alt="" coords="252,107,346,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="184,89,239,104,234,105,184,94"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="MisereTTT_Board::is_lose" name="MisereTTT_Board::is_lose">
+<area shape="rect" id="Node000001" title="Checks if player formed 3&#45;in&#45;a&#45;row (which means they lost)." alt="" coords="5,5,180,32"/>
+<area shape="rect" id="Node000002" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="228,5,361,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,16,215,19,209,19,180,21"/>
+</map>

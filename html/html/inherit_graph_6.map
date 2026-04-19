@@ -1,0 +1,31 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_u_i.html" title=" " alt="" coords="5,335,90,361"/>
+<area shape="rect" id="Node000001" href="$class_diamond_t_t_t___u_i.html" title="User Interface for Diamond Tic&#45;Tac&#45;Toe." alt="" coords="146,5,264,32"/>
+<area shape="poly" id="edge18_Node000000_Node000001" title=" " alt="" coords="46,319,51,262,64,188,76,149,91,111,111,75,136,42,154,30,152,35,140,46,115,78,96,113,81,151,69,190,56,262,52,319"/>
+<area shape="rect" id="Node000002" href="$class_five_by_five_t_t_t___u_i.html" title="UI for 5x5 Tic&#45;Tac&#45;Toe." alt="" coords="139,56,271,83"/>
+<area shape="poly" id="edge19_Node000000_Node000002" title=" " alt="" coords="49,319,56,271,71,211,96,148,114,119,136,93,155,81,152,85,140,97,119,122,101,151,76,212,61,272,54,320"/>
+<area shape="rect" id="Node000003" href="$class_four_by_four_t_t_t___u_i.html" title="UI for 4x4 Tic&#45;Tac&#45;Toe." alt="" coords="138,107,272,133"/>
+<area shape="poly" id="edge20_Node000000_Node000003" title=" " alt="" coords="51,319,61,280,78,233,102,185,136,143,156,132,153,136,139,147,107,188,83,235,66,282,57,320"/>
+<area shape="rect" id="Node000004" href="$class_four_in_a_row___u_i.html" title="UI for Four&#45;in&#45;a&#45;Row." alt="" coords="147,157,262,184"/>
+<area shape="poly" id="edge21_Node000000_Node000004" title=" " alt="" coords="56,319,86,257,108,223,136,194,157,182,154,187,139,198,112,227,90,259,61,321"/>
+<area shape="rect" id="Node000005" href="$class_infinity_t_t_t___u_i.html" title="UI for Infinity Tic&#45;Tac&#45;Toe." alt="" coords="152,208,258,235"/>
+<area shape="poly" id="edge22_Node000000_Node000005" title=" " alt="" coords="64,321,95,282,136,244,160,233,157,237,139,249,99,286,68,324"/>
+<area shape="rect" id="Node000006" href="$class_memory_t_t_t___u_i.html" title="UI for Memory Tic&#45;Tac&#45;Toe." alt="" coords="148,259,262,285"/>
+<area shape="poly" id="edge23_Node000000_Node000006" title=" " alt="" coords="82,324,137,295,166,284,163,288,139,300,86,328"/>
+<area shape="rect" id="Node000007" href="$class_misere_t_t_t___u_i.html" title="UI for Misere Tic&#45;Tac&#45;Toe." alt="" coords="152,309,258,336"/>
+<area shape="poly" id="edge24_Node000000_Node000007" title=" " alt="" coords="104,337,154,329,150,333,107,341"/>
+<area shape="rect" id="Node000008" href="$class_numerical_t_t_t___u_i.html" title="UI for Numerical Tic&#45;Tac&#45;Toe." alt="" coords="142,360,268,387"/>
+<area shape="poly" id="edge25_Node000000_Node000008" title=" " alt="" coords="104,355,144,362,139,365,106,360"/>
+<area shape="rect" id="Node000009" href="$class_obstacle_t_t_t___u_i.html" title="UI for Obstacle Tic&#45;Tac&#45;Toe." alt="" coords="146,411,264,437"/>
+<area shape="poly" id="edge26_Node000000_Node000009" title=" " alt="" coords="83,367,139,396,167,409,162,411,137,401,85,372"/>
+<area shape="rect" id="Node000010" href="$class_pyramid_t_t_t___u_i.html" title="UI for Pyramid Tic&#45;Tac&#45;Toe." alt="" coords="148,461,262,488"/>
+<area shape="poly" id="edge27_Node000000_Node000010" title=" " alt="" coords="66,371,99,410,139,447,161,460,156,462,136,452,95,414,66,376"/>
+<area shape="rect" id="Node000011" href="$class_s_u_s___u_i.html" title="UI for SUS Game." alt="" coords="170,512,240,539"/>
+<area shape="poly" id="edge28_Node000000_Node000011" title=" " alt="" coords="59,373,90,437,112,469,139,498,172,516,167,518,136,502,108,473,86,439,58,379"/>
+<area shape="rect" id="Node000012" href="$class_ultimate_t_t_t___u_i.html" title="UI for Ultimate Tic&#45;Tac&#45;Toe." alt="" coords="147,563,262,589"/>
+<area shape="poly" id="edge29_Node000000_Node000012" title=" " alt="" coords="54,374,66,414,83,461,107,508,139,549,157,562,152,563,136,553,102,511,78,463,61,416,54,379"/>
+<area shape="rect" id="Node000013" href="$class_word_t_t_t___u_i.html" title="UI for Word Tic&#45;Tac&#45;Toe." alt="" coords="157,613,253,640"/>
+<area shape="poly" id="edge30_Node000000_Node000013" title=" " alt="" coords="51,374,61,424,76,484,101,545,119,574,139,599,159,614,153,614,136,603,114,577,96,548,71,485,56,425,51,379"/>
+<area shape="rect" id="Node000014" href="$class_x_o___u_i.html" title="User Interface for X&#45;O Game." alt="" coords="174,664,236,691"/>
+<area shape="poly" id="edge31_Node000000_Node000014" title=" " alt="" coords="49,374,56,434,69,506,81,545,96,583,115,618,140,650,156,662,176,672,171,672,153,667,136,654,111,621,91,585,76,547,64,508,51,434,49,380"/>
+</map>

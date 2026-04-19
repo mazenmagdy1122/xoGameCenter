@@ -1,0 +1,5 @@
+<map id="ObstacleTTT_Board::is_draw" name="ObstacleTTT_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for draw (full board)." alt="" coords="200,5,346,48"/>
+<area shape="rect" id="Node000002" href="$class_obstacle_t_t_t___board.html#a369279fb9b9fea96363dc79eea4164b8" title="Checks if game is over." alt="" coords="5,5,152,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,27,152,29,152,24,187,26"/>
+</map>

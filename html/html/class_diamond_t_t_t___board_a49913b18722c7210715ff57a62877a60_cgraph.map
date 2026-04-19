@@ -1,0 +1,5 @@
+<map id="DiamondTTT_Board::get_all_lines" name="DiamondTTT_Board::get_all_lines">
+<area shape="rect" id="Node000001" title="Returns all possible winning lines on the board." alt="" coords="5,5,170,48"/>
+<area shape="rect" id="Node000002" href="$_diamond_t_t_t___classes_8cpp.html#aa2eec34c4a4de7a9a6ab726bbc0d12d4" title=" " alt="" coords="218,13,303,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,24,205,26,200,27,170,29"/>
+</map>

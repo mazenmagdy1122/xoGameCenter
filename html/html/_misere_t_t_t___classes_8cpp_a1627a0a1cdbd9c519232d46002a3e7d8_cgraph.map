@@ -1,0 +1,8 @@
+<map id="misere_findBestMove" name="misere_findBestMove">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,153,56"/>
+<area shape="rect" id="Node000002" href="$_misere_t_t_t___classes_8cpp.html#aa3b49ce49ccc40e6b7071031f51f37ce" title=" " alt="" coords="201,29,317,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,40,188,43,183,43,153,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="233,28,229,21,232,11,242,5,259,3,277,5,287,15,282,14,275,10,259,8,244,10,236,14,234,20,238,30"/>
+<area shape="rect" id="Node000003" href="$_misere_t_t_t___classes_8cpp.html#ae6a325f2a855afe40e8419d405ecb649" title=" " alt="" coords="365,29,445,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="317,40,352,43,347,43,317,45"/>
+</map>

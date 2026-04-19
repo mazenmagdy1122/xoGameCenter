@@ -1,0 +1,22 @@
+<map id="Player::get_name" name="Player::get_name">
+<area shape="rect" id="Node000001" title="Get the player&#39;s name." alt="" coords="341,208,464,235"/>
+<area shape="rect" id="Node000002" href="$class_diamond_t_t_t___u_i.html#a0ef2006311ffe7e5026ad66b1c87c19c" title="Gets a valid move from the player." alt="" coords="106,5,290,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="389,193,375,160,354,120,326,80,291,46,273,35,272,30,295,42,330,76,359,117,380,158,395,194"/>
+<area shape="rect" id="Node000003" href="$class_four_in_a_row___u_i.html#ab65a12f7100299e66f9bb1bac623cb99" title="Ask the user (or AI) to make a move." alt="" coords="108,56,288,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="383,195,346,145,320,119,292,97,270,86,269,81,294,92,324,115,350,142,388,195"/>
+<area shape="rect" id="Node000004" href="$class_infinity_t_t_t___u_i.html#a3cbda3f6d98f4de7e8c20e95962c14de" title="Ask the user (or AI) to make a move." alt="" coords="113,107,283,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="371,198,335,173,292,148,263,137,262,131,294,143,338,168,376,198"/>
+<area shape="rect" id="Node000005" href="$class_misere_t_t_t___u_i.html#a1519d9505f829b61324b0cc69cc3bb21" title="Ask the user (or AI) to make a move." alt="" coords="113,157,283,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="328,205,255,187,254,182,333,203"/>
+<area shape="rect" id="Node000006" href="$class_numerical_t_t_t___u_i.html#acd04f8fa14caf5edc971041ed4aa3978" title="Ask the user (or AI) to make a move." alt="" coords="103,208,293,235"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="323,222,294,224,293,219,328,220"/>
+<area shape="rect" id="Node000007" href="$class_s_u_s___u_i.html#a9c7a3c09a5e18a3d89f448ea93b6dea6" title="Ask the user (or AI) to make a move." alt="" coords="130,259,266,285"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="329,240,256,261,254,256,333,238"/>
+<area shape="rect" id="Node000008" href="$class_ultimate_t_t_t___u_i.html#a191b2179e59b27f4cb1b7d77831deda8" title="Gets a move (main coordinates and sub&#45;coordinates)." alt="" coords="108,309,288,336"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="376,243,338,274,294,300,264,311,262,306,292,295,335,270,371,246"/>
+<area shape="rect" id="Node000009" href="$_main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,385,55,412"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="388,246,350,302,324,328,294,350,263,366,230,378,163,393,102,400,56,402,55,397,102,395,162,388,229,373,261,361,292,346,321,324,346,298,384,249"/>
+<area shape="rect" id="Node000010" href="$class_game_manager.html#a71f46d5189dac5c773f608cea1b5a203" title="Run the main game loop until someone wins or the game ends." alt="" coords="132,411,264,437"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="393,248,356,322,329,361,295,394,261,413,259,408,291,390,325,357,352,319,388,251"/>
+<area shape="poly" id="edge10_Node000010_Node000009" title=" " alt="" coords="115,414,55,405,55,400,118,410"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="MemoryTTT_Board" name="MemoryTTT_Board">
+<area shape="rect" id="Node000001" title="Represents a 3x3 board where moves are hidden after being played." alt="" coords="5,80,139,107"/>
+<area shape="rect" id="Node000002" href="$class_board.html" title=" " alt="" coords="20,5,124,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,46,75,80,69,79,70,50"/>
+</map>

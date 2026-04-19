@@ -1,0 +1,5 @@
+<map id="findBestMove" name="findBestMove">
+<area shape="rect" id="Node000001" title=" " alt="" coords="237,5,338,32"/>
+<area shape="rect" id="Node000002" href="$class_diamond_t_t_t___u_i.html#a0ef2006311ffe7e5026ad66b1c87c19c" title="Gets a valid move from the player." alt="" coords="5,5,189,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,19,189,21,189,16,224,19"/>
+</map>

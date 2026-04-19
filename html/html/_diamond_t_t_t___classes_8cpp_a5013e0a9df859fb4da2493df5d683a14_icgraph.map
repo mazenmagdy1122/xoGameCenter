@@ -1,0 +1,16 @@
+<map id="isValidCell" name="isValidCell">
+<area shape="rect" id="Node000001" title=" " alt="" coords="699,44,781,71"/>
+<area shape="rect" id="Node000002" href="$_diamond_t_t_t___classes_8cpp.html#a99385536ef7230319f7a10a341b03c2a" title=" " alt="" coords="267,5,368,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="681,39,650,35,574,25,497,21,369,20,368,14,497,15,574,20,651,29,687,40"/>
+<area shape="rect" id="Node000004" href="$_diamond_t_t_t___classes_8cpp.html#a4237ac1aecfc9c173e8e7192aa29736a" title=" " alt="" coords="564,44,651,71"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="680,57,651,60,651,55,686,57"/>
+<area shape="rect" id="Node000005" href="$_diamond_t_t_t___classes_8cpp.html#a1339d22914dae182a292967f5cf68c7b" title=" " alt="" coords="446,68,516,95"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="687,75,651,85,579,90,517,87,517,82,579,84,650,80,682,76"/>
+<area shape="rect" id="Node000003" href="$class_diamond_t_t_t___u_i.html#a0ef2006311ffe7e5026ad66b1c87c19c" title="Gets a valid move from the player." alt="" coords="5,5,189,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="248,19,189,21,189,16,254,18"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="552,68,517,77,516,72,546,69"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="429,62,354,35,355,30,434,63"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="501,52,495,49,481,47,469,49,462,53,460,59,463,69,459,66,455,59,458,50,467,44,481,41,497,44,506,53"/>
+<area shape="rect" id="Node000006" href="$class_word_t_t_t___u_i.html#ad9259f913cd660f0b7238ec1fec58da9" title="Ask the user (or AI) to make a move." alt="" coords="237,68,398,95"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="428,81,399,84,399,79,433,81"/>
+</map>

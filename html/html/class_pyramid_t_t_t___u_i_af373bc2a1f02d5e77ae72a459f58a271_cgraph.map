@@ -1,0 +1,14 @@
+<map id="PyramidTTT_UI::get_move" name="PyramidTTT_UI::get_move">
+<area shape="rect" id="Node000001" title="Gets a move from the player." alt="" coords="5,107,185,133"/>
+<area shape="rect" id="Node000002" href="$class_board.html#a117f2e61fdb7deccca333bbbc9c62d3a" title="Return a copy of the current board as a 2D vector." alt="" coords="233,5,396,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,104,168,73,232,42,251,36,246,39,234,46,171,78,119,108"/>
+<area shape="rect" id="Node000003" href="$class_player.html#a508617eddfae8915d098102d480fc888" title="Get a pointer to the game board." alt="" coords="242,56,387,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="155,104,241,85,237,88,157,108"/>
+<area shape="rect" id="Node000004" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="248,107,381,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="184,117,235,119,230,121,186,123"/>
+<area shape="rect" id="Node000005" href="$class_player.html#a2df3bd299bf7aecfa2275ec6902a60f8" title="Get player type (e.g., &#39;H&#39; or &#39;C&#39;)." alt="" coords="256,157,372,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="156,131,243,153,238,155,156,137"/>
+<area shape="rect" id="Node000006" href="$_pyramid_t_t_t___classes_8cpp.html#a8456c7e4c29b17866d31e9450841c71a" title=" " alt="" coords="253,232,376,259"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="121,131,278,222,274,226,119,136"/>
+<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="277,231,271,223,275,213,290,207,314,205,340,208,356,217,350,216,339,213,314,211,291,213,279,217,276,223,282,233"/>
+</map>

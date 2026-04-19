@@ -1,0 +1,14 @@
+<map id="DiamondTTT_Board::game_is_over" name="DiamondTTT_Board::game_is_over">
+<area shape="rect" id="Node000001" title="Checks if the game is over." alt="" coords="5,23,184,65"/>
+<area shape="rect" id="Node000002" href="$class_diamond_t_t_t___board.html#acfb740eb8463a7df46907b9584e1a6ac" title="Checks for a draw condition." alt="" coords="232,5,423,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,32,219,30,213,31,185,37"/>
+<area shape="rect" id="Node000003" href="$class_diamond_t_t_t___board.html#a2eddb6b0ca71f227c737071f28740dcb" title="Checks if the player has won (formed specific patterns)." alt="" coords="471,31,654,57"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="184,41,456,41,455,47,184,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="424,26,458,32,453,33,424,32"/>
+<area shape="rect" id="Node000004" href="$_diamond_t_t_t___classes_8cpp.html#ae432052e70b669c1431be88a8c4f33b7" title=" " alt="" coords="729,5,809,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="654,30,711,26,716,25,655,35"/>
+<area shape="rect" id="Node000006" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="702,56,836,83"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="655,53,689,59,684,59,654,58"/>
+<area shape="rect" id="Node000005" href="$_diamond_t_t_t___classes_8cpp.html#aa2eec34c4a4de7a9a6ab726bbc0d12d4" title=" " alt="" coords="884,5,969,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="809,16,871,19,865,19,809,21"/>
+</map>

@@ -1,0 +1,30 @@
+<map id="DiamondTTT_UI::get_move" name="DiamondTTT_UI::get_move">
+<area shape="rect" id="Node000001" title="Gets a valid move from the player." alt="" coords="5,208,189,235"/>
+<area shape="rect" id="Node000002" href="$_diamond_t_t_t___classes_8cpp.html#a99385536ef7230319f7a10a341b03c2a" title=" " alt="" coords="268,81,369,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,206,164,163,199,139,235,118,255,111,251,114,238,122,202,143,167,167,115,210"/>
+<area shape="rect" id="Node000008" href="$class_board.html#a117f2e61fdb7deccca333bbbc9c62d3a" title="Return a copy of the current board as a 2D vector." alt="" coords="237,132,400,159"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="133,205,236,168,260,163,255,165,238,173,136,210"/>
+<area shape="rect" id="Node000009" href="$class_player.html#a508617eddfae8915d098102d480fc888" title="Get a pointer to the game board." alt="" coords="246,183,391,209"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="188,208,233,205,228,207,190,213"/>
+<area shape="rect" id="Node000010" href="$class_player.html#aed2af19790ba73190e3ebeea589518e1" title="Get the player&#39;s name." alt="" coords="257,233,380,260"/>
+<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="189,229,244,237,239,239,190,234"/>
+<area shape="rect" id="Node000011" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="252,284,385,311"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="135,232,238,269,260,279,255,279,236,275,134,238"/>
+<area shape="rect" id="Node000012" href="$class_player.html#a2df3bd299bf7aecfa2275ec6902a60f8" title="Get player type (e.g., &#39;H&#39; or &#39;C&#39;)." alt="" coords="260,335,376,361"/>
+<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="114,232,167,275,202,299,238,320,253,329,247,328,235,325,199,304,164,280,113,238"/>
+<area shape="rect" id="Node000003" href="$_diamond_t_t_t___classes_8cpp.html#ae432052e70b669c1431be88a8c4f33b7" title=" " alt="" coords="570,157,649,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="369,105,557,156,552,158,369,110"/>
+<area shape="rect" id="Node000005" href="$_diamond_t_t_t___classes_8cpp.html#a5013e0a9df859fb4da2493df5d683a14" title=" " alt="" coords="702,5,784,32"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="351,78,447,43,506,24,566,13,609,11,653,13,689,16,684,17,653,19,609,17,567,19,507,30,449,48,354,83"/>
+<area shape="rect" id="Node000006" href="$_diamond_t_t_t___classes_8cpp.html#a1339d22914dae182a292967f5cf68c7b" title=" " alt="" coords="448,81,518,108"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="369,92,435,94,430,96,370,97"/>
+<area shape="rect" id="Node000004" href="$_diamond_t_t_t___classes_8cpp.html#aa2eec34c4a4de7a9a6ab726bbc0d12d4" title=" " alt="" coords="701,132,786,159"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="649,161,688,156,683,157,650,166"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="508,106,575,149,570,149,507,111"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="519,99,688,134,683,135,519,104"/>
+<area shape="poly" id="edge10_Node000006_Node000005" title=" " alt="" coords="501,78,530,59,565,41,627,26,689,20,684,22,628,31,567,47,533,63,504,83"/>
+<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="461,80,457,73,460,63,469,57,483,55,499,57,508,66,503,66,497,62,483,60,471,62,464,66,462,72,466,82"/>
+<area shape="rect" id="Node000007" href="$_diamond_t_t_t___classes_8cpp.html#a4237ac1aecfc9c173e8e7192aa29736a" title=" " alt="" coords="566,56,653,83"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="518,85,554,80,549,82,520,90"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="646,53,694,37,690,39,648,58"/>
+</map>

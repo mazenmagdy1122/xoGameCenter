@@ -1,0 +1,5 @@
+<map id="UltimateTTT_Board" name="UltimateTTT_Board">
+<area shape="rect" id="Node000001" title="Represents a meta&#45;board containing 9 sub&#45;boards." alt="" coords="5,80,141,107"/>
+<area shape="rect" id="Node000002" href="$class_board.html" title=" " alt="" coords="21,5,125,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,46,76,80,70,79,71,50"/>
+</map>

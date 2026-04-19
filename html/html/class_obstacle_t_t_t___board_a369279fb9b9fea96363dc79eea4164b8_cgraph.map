@@ -1,0 +1,10 @@
+<map id="ObstacleTTT_Board::game_is_over" name="ObstacleTTT_Board::game_is_over">
+<area shape="rect" id="Node000001" title="Checks if game is over." alt="" coords="5,35,152,77"/>
+<area shape="rect" id="Node000002" href="$class_obstacle_t_t_t___board.html#a7257ea5b7774413fb818420f28c56d85" title="Checks for draw (full board)." alt="" coords="200,5,346,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,42,187,39,182,40,153,48"/>
+<area shape="rect" id="Node000003" href="$class_obstacle_t_t_t___board.html#aa6ddc189fe7c6f5830a9a1090f71b373" title="Checks for 4&#45;in&#45;a&#45;row winning condition." alt="" coords="394,35,540,77"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="152,56,200,57,346,57,381,59,376,59,346,63,200,63,152,61"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="347,35,382,43,376,43,347,40"/>
+<area shape="rect" id="Node000004" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="588,43,722,69"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="541,53,576,56,570,56,541,59"/>
+</map>

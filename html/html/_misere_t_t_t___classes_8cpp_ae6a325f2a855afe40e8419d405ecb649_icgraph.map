@@ -1,0 +1,10 @@
+<map id="checkLine" name="checkLine">
+<area shape="rect" id="Node000001" title=" " alt="" coords="583,29,664,56"/>
+<area shape="rect" id="Node000002" href="$_misere_t_t_t___classes_8cpp.html#aa3b49ce49ccc40e6b7071031f51f37ce" title=" " alt="" coords="419,29,535,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="565,43,536,45,535,40,571,43"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="500,13,493,10,477,8,462,10,454,14,452,20,456,30,452,28,447,21,450,11,461,5,477,3,495,5,506,15"/>
+<area shape="rect" id="Node000003" href="$_misere_t_t_t___classes_8cpp.html#a1627a0a1cdbd9c519232d46002a3e7d8" title=" " alt="" coords="224,29,371,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="401,43,371,45,371,40,406,43"/>
+<area shape="rect" id="Node000004" href="$class_misere_t_t_t___u_i.html#a1519d9505f829b61324b0cc69cc3bb21" title="Ask the user (or AI) to make a move." alt="" coords="5,29,176,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="206,43,176,45,176,40,211,43"/>
+</map>

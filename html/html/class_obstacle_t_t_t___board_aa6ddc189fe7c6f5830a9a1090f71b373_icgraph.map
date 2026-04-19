@@ -1,0 +1,8 @@
+<map id="ObstacleTTT_Board::is_win" name="ObstacleTTT_Board::is_win">
+<area shape="rect" id="Node000001" title="Checks for 4&#45;in&#45;a&#45;row winning condition." alt="" coords="394,5,540,48"/>
+<area shape="rect" id="Node000002" href="$class_obstacle_t_t_t___board.html#a369279fb9b9fea96363dc79eea4164b8" title="Checks if game is over." alt="" coords="5,5,152,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="376,24,346,25,200,25,152,27,152,21,200,20,346,20,381,23"/>
+<area shape="rect" id="Node000003" href="$class_obstacle_t_t_t___board.html#a7257ea5b7774413fb818420f28c56d85" title="Checks for draw (full board)." alt="" coords="200,35,346,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="381,40,346,48,346,42,376,40"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="181,43,152,40,152,35,187,42"/>
+</map>

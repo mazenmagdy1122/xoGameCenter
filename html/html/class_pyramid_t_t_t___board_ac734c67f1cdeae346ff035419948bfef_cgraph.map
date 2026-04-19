@@ -1,0 +1,7 @@
+<map id="PyramidTTT_Board::is_draw" name="PyramidTTT_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for draw." alt="" coords="5,5,193,32"/>
+<area shape="rect" id="Node000002" href="$class_pyramid_t_t_t___board.html#a09564e59e432743c7f1d82f3e0346eb7" title="Checks for 3&#45;in&#45;a&#45;row." alt="" coords="241,5,420,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,16,228,19,222,19,193,21"/>
+<area shape="rect" id="Node000003" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="468,5,601,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="420,16,455,19,450,19,420,21"/>
+</map>

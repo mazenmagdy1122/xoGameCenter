@@ -1,0 +1,8 @@
+<map id="FourInARow_Board::is_win" name="FourInARow_Board::is_win">
+<area shape="rect" id="Node000001" title="Checks for 4 consecutive symbols." alt="" coords="465,13,645,40"/>
+<area shape="rect" id="Node000002" href="$class_four_in_a_row___board.html#a526c423b94ab4c5237b177a2253a8571" title="Checks if game is over." alt="" coords="5,5,181,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="449,29,181,29,181,24,450,24"/>
+<area shape="rect" id="Node000003" href="$class_four_in_a_row___board.html#af7adcf2ff0fbdd80c6229d8d1220d217" title="Checks for a draw (full board)." alt="" coords="229,39,417,65"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="452,38,418,44,417,39,447,38"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="211,40,181,39,181,34,216,40"/>
+</map>

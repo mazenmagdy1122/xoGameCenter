@@ -1,0 +1,5 @@
+<map id="ObstacleTTT_Board" name="ObstacleTTT_Board">
+<area shape="rect" id="Node000001" title="Represents a 6x6 board with dynamic obstacles." alt="" coords="5,80,144,107"/>
+<area shape="rect" id="Node000002" href="$class_board.html" title=" " alt="" coords="22,5,127,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,46,77,80,72,79,73,50"/>
+</map>

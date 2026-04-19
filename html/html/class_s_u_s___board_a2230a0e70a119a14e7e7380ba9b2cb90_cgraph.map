@@ -1,0 +1,7 @@
+<map id="SUS_Board::is_win" name="SUS_Board::is_win">
+<area shape="rect" id="Node000001" title="Checks if player has the higher score at game end." alt="" coords="5,31,141,57"/>
+<area shape="rect" id="Node000002" href="$class_s_u_s___board.html#acd2c39612239065da3aea67ac7c27aa4" title="Checks if board is full." alt="" coords="189,5,368,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,33,175,31,170,32,142,38"/>
+<area shape="rect" id="Node000003" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="212,56,345,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="141,50,199,59,194,60,141,55"/>
+</map>

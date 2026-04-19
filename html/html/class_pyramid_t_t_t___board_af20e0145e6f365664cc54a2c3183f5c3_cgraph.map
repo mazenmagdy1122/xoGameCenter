@@ -1,0 +1,10 @@
+<map id="PyramidTTT_Board::game_is_over" name="PyramidTTT_Board::game_is_over">
+<area shape="rect" id="Node000001" title="Checks if game is over." alt="" coords="5,23,180,65"/>
+<area shape="rect" id="Node000002" href="$class_pyramid_t_t_t___board.html#ac734c67f1cdeae346ff035419948bfef" title="Checks for draw." alt="" coords="228,5,415,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,32,215,30,210,31,180,37"/>
+<area shape="rect" id="Node000003" href="$class_pyramid_t_t_t___board.html#a09564e59e432743c7f1d82f3e0346eb7" title="Checks for 3&#45;in&#45;a&#45;row." alt="" coords="463,31,642,57"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="180,41,448,41,447,47,180,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="415,26,450,32,445,32,415,32"/>
+<area shape="rect" id="Node000004" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="690,31,824,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="642,41,677,44,672,44,642,47"/>
+</map>

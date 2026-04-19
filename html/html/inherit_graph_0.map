@@ -1,0 +1,31 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_board.html" title=" " alt="" coords="5,335,110,361"/>
+<area shape="rect" id="Node000001" href="$class_diamond_t_t_t___board.html" title="Implementation of the Board for Diamond Tic&#45;Tac&#45;Toe." alt="" coords="166,5,304,32"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="57,319,63,261,79,187,91,148,108,110,129,74,156,42,175,30,172,35,159,46,134,77,113,112,96,150,84,189,69,262,63,319"/>
+<area shape="rect" id="Node000002" href="$class_five_by_five_t_t_t___board.html" title="Represents a 5x5 Tic&#45;Tac&#45;Toe board." alt="" coords="159,56,311,83"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="59,319,68,270,86,210,114,147,133,118,156,93,176,81,173,85,159,97,137,122,119,150,91,212,74,271,65,320"/>
+<area shape="rect" id="Node000003" href="$class_four_by_four_t_t_t___board.html" title="Represents a 4x4 Tic&#45;Tac&#45;Toe board." alt="" coords="158,107,312,133"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="63,319,74,280,93,233,120,185,156,143,177,132,174,136,159,147,124,188,98,235,79,282,68,320"/>
+<area shape="rect" id="Node000004" href="$class_four_in_a_row___board.html" title="Represents a 6x7 board where pieces drop to the bottom." alt="" coords="167,157,302,184"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="68,319,101,256,126,223,156,194,179,182,176,187,159,198,130,226,106,259,72,321"/>
+<area shape="rect" id="Node000005" href="$class_infinity_t_t_t___board.html" title="Represents a 3x3 board where the oldest move disappears after 3 moves." alt="" coords="172,208,298,235"/>
+<area shape="poly" id="edge5_Node000000_Node000005" title=" " alt="" coords="76,321,111,281,156,244,183,233,179,237,159,249,115,285,81,323"/>
+<area shape="rect" id="Node000006" href="$class_memory_t_t_t___board.html" title="Represents a 3x3 board where moves are hidden after being played." alt="" coords="168,259,302,285"/>
+<area shape="poly" id="edge6_Node000000_Node000006" title=" " alt="" coords="95,325,157,295,190,284,186,288,159,300,98,329"/>
+<area shape="rect" id="Node000007" href="$class_misere_t_t_t___board.html" title="Represents a 3x3 board where getting 3&#45;in&#45;a&#45;row causes you to LOSE." alt="" coords="172,309,298,336"/>
+<area shape="poly" id="edge7_Node000000_Node000007" title=" " alt="" coords="124,336,174,330,170,333,127,341"/>
+<area shape="rect" id="Node000008" href="$class_numerical_t_t_t___board.html" title="Represents a board where players place numbers to sum to 15." alt="" coords="162,360,308,387"/>
+<area shape="poly" id="edge8_Node000000_Node000008" title=" " alt="" coords="124,355,164,361,159,364,127,360"/>
+<area shape="rect" id="Node000009" href="$class_obstacle_t_t_t___board.html" title="Represents a 6x6 board with dynamic obstacles." alt="" coords="166,411,304,437"/>
+<area shape="poly" id="edge9_Node000000_Node000009" title=" " alt="" coords="96,366,159,396,191,409,186,411,157,401,97,372"/>
+<area shape="rect" id="Node000010" href="$class_pyramid_t_t_t___board.html" title="Represents a pyramid&#45;shaped board." alt="" coords="168,461,302,488"/>
+<area shape="poly" id="edge10_Node000000_Node000010" title=" " alt="" coords="78,371,115,411,159,447,184,460,178,462,156,452,111,415,78,377"/>
+<area shape="rect" id="Node000011" href="$class_s_u_s___board.html" title="Represents the SUS game board." alt="" coords="190,512,280,539"/>
+<area shape="poly" id="edge11_Node000000_Node000011" title=" " alt="" coords="70,373,106,437,130,470,159,498,192,515,187,517,156,502,126,473,101,440,70,378"/>
+<area shape="rect" id="Node000012" href="$class_ultimate_t_t_t___board.html" title="Represents a meta&#45;board containing 9 sub&#45;boards." alt="" coords="167,563,302,589"/>
+<area shape="poly" id="edge12_Node000000_Node000012" title=" " alt="" coords="65,373,79,414,98,461,124,508,159,549,178,562,173,562,156,553,120,511,93,463,74,416,65,379"/>
+<area shape="rect" id="Node000013" href="$class_word_t_t_t___board.html" title="Represents a 3x3 board where players try to form words." alt="" coords="177,613,293,640"/>
+<area shape="poly" id="edge13_Node000000_Node000013" title=" " alt="" coords="62,374,74,425,91,484,119,546,137,574,159,599,179,614,173,614,156,603,133,578,114,549,86,486,68,426,62,379"/>
+<area shape="rect" id="Node000014" href="$class_x___o___board.html" title="Represents the Tic&#45;Tac&#45;Toe game board." alt="" coords="191,664,279,691"/>
+<area shape="poly" id="edge14_Node000000_Node000014" title=" " alt="" coords="60,374,69,434,84,507,96,546,113,584,134,619,159,650,174,661,193,671,188,670,172,665,156,654,129,622,108,586,91,548,79,509,63,435,60,380"/>
+</map>

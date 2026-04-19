@@ -1,0 +1,5 @@
+<map id="UltimateTTT_Board::is_draw" name="UltimateTTT_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for draw." alt="" coords="197,5,340,48"/>
+<area shape="rect" id="Node000002" href="$class_ultimate_t_t_t___board.html#a146c39d77c2df2fe02963f48c53e00ec" title="Checks if game is over." alt="" coords="5,5,149,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,27,149,29,149,24,184,26"/>
+</map>

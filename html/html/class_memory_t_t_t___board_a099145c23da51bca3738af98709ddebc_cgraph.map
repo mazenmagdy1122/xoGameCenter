@@ -1,0 +1,10 @@
+<map id="MemoryTTT_Board::game_is_over" name="MemoryTTT_Board::game_is_over">
+<area shape="rect" id="Node000001" title="Checks if game is over." alt="" coords="5,23,179,65"/>
+<area shape="rect" id="Node000002" href="$class_memory_t_t_t___board.html#a5d3d089831a1af8a40ad967793a54188" title="Checks for draw." alt="" coords="227,5,413,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,32,214,30,208,31,179,37"/>
+<area shape="rect" id="Node000003" href="$class_memory_t_t_t___board.html#aef154b312321dc29bd1e661e953005aa" title="Checks for a win based on the internal (hidden) state." alt="" coords="461,31,639,57"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="179,41,446,41,445,47,179,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="413,26,448,33,443,32,413,32"/>
+<area shape="rect" id="Node000004" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="687,31,821,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="640,41,674,44,669,44,640,47"/>
+</map>

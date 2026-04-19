@@ -1,0 +1,8 @@
+<map id="misere_minimax" name="misere_minimax">
+<area shape="rect" id="Node000001" title=" " alt="" coords="419,29,535,56"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="506,14,497,10,477,8,459,10,449,15,446,20,451,30,446,28,441,21,445,11,457,5,477,3,499,5,512,15"/>
+<area shape="rect" id="Node000002" href="$_misere_t_t_t___classes_8cpp.html#a1627a0a1cdbd9c519232d46002a3e7d8" title=" " alt="" coords="224,29,371,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="401,43,371,45,371,40,406,43"/>
+<area shape="rect" id="Node000003" href="$class_misere_t_t_t___u_i.html#a1519d9505f829b61324b0cc69cc3bb21" title="Ask the user (or AI) to make a move." alt="" coords="5,29,176,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="206,43,176,45,176,40,211,43"/>
+</map>

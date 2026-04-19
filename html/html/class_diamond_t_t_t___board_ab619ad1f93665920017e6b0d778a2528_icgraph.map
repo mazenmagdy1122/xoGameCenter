@@ -1,0 +1,7 @@
+<map id="DiamondTTT_Board::is_valid_cell" name="DiamondTTT_Board::is_valid_cell">
+<area shape="rect" id="Node000001" title="Checks if a coordinate is part of the diamond shape." alt="" coords="252,39,408,81"/>
+<area shape="rect" id="Node000002" href="$class_diamond_t_t_t___board.html#a7ad02e6ca6696b65e5016af5ce92a3af" title="Constructor that initializes the diamond&#45;shaped grid." alt="" coords="5,5,204,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="234,47,204,44,204,39,239,46"/>
+<area shape="rect" id="Node000003" href="$class_diamond_t_t_t___board.html#ae64b53c6dbf70c368bc98e6ce416146f" title="Updates the board with a move." alt="" coords="12,72,197,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="234,74,198,82,197,77,239,73"/>
+</map>

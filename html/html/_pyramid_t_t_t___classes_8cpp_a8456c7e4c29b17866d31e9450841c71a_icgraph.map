@@ -1,0 +1,6 @@
+<map id="minimax_pyramid" name="minimax_pyramid">
+<area shape="rect" id="Node000001" title=" " alt="" coords="233,29,356,56"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="327,14,317,10,294,8,274,10,262,15,260,20,265,30,260,28,254,21,259,11,272,5,294,3,318,5,332,14"/>
+<area shape="rect" id="Node000002" href="$class_pyramid_t_t_t___u_i.html#af373bc2a1f02d5e77ae72a459f58a271" title="Gets a move from the player." alt="" coords="5,29,185,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,43,185,45,185,40,220,43"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="FourInARow_Board::FourInARow_Board" name="FourInARow_Board::FourInARow_Board">
+<area shape="rect" id="Node000001" title="Constructor initializing 6x7 grid." alt="" coords="5,5,186,48"/>
+<area shape="rect" id="Node000002" href="$class_board.html#ae5dfded241ee3644196e2f6074d1d0b1" title=" " alt="" coords="234,13,380,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,24,220,26,215,27,186,29"/>
+</map>

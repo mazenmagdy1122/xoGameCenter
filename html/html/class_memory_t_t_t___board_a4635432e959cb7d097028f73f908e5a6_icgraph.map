@@ -1,0 +1,5 @@
+<map id="MemoryTTT_Board::get_hidden_board" name="MemoryTTT_Board::get_hidden_board">
+<area shape="rect" id="Node000001" title="Returns the true state of the board (for AI logic)." alt="" coords="232,5,391,48"/>
+<area shape="rect" id="Node000002" href="$class_memory_t_t_t___u_i.html#a1bfeb53fdd153a8124ec82f80e9aee8f" title="Ask the user (or AI) to make a move." alt="" coords="5,13,184,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,27,184,29,184,24,219,26"/>
+</map>

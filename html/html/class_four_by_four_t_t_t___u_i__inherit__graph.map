@@ -1,0 +1,5 @@
+<map id="FourByFourTTT_UI" name="FourByFourTTT_UI">
+<area shape="rect" id="Node000001" title="UI for 4x4 Tic&#45;Tac&#45;Toe." alt="" coords="5,80,140,107"/>
+<area shape="rect" id="Node000002" href="$class_u_i.html" title=" " alt="" coords="30,5,115,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,46,75,80,70,79,71,50"/>
+</map>

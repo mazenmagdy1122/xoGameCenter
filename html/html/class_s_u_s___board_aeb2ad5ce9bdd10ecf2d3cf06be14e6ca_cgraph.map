@@ -1,0 +1,5 @@
+<map id="SUS_Board::is_draw" name="SUS_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for draw (equal scores at game end)." alt="" coords="5,5,149,32"/>
+<area shape="rect" id="Node000002" href="$class_s_u_s___board.html#acd2c39612239065da3aea67ac7c27aa4" title="Checks if board is full." alt="" coords="197,5,376,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,16,184,19,178,19,149,21"/>
+</map>

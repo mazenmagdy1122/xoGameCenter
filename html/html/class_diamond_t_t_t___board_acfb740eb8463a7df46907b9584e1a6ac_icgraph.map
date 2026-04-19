@@ -1,0 +1,5 @@
+<map id="DiamondTTT_Board::is_draw" name="DiamondTTT_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for a draw condition." alt="" coords="232,13,423,40"/>
+<area shape="rect" id="Node000002" href="$class_diamond_t_t_t___board.html#a5e242e4211cf5540d9a0ec1000b2672a" title="Checks if the game is over." alt="" coords="5,5,184,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,27,184,29,184,24,219,26"/>
+</map>

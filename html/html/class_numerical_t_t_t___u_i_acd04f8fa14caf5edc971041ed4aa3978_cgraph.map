@@ -1,0 +1,17 @@
+<map id="NumericalTTT_UI::get_move" name="NumericalTTT_UI::get_move">
+<area shape="rect" id="Node000001" title="Ask the user (or AI) to make a move." alt="" coords="5,221,196,248"/>
+<area shape="rect" id="Node000002" href="$class_numerical_t_t_t___board.html#a261550cdba878578d728293f2cfa8f51" title="Returns available even numbers (for Player 2)." alt="" coords="253,5,398,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,219,162,152,200,111,242,74,250,71,246,75,245,78,203,115,166,156,114,222"/>
+<area shape="rect" id="Node000003" href="$class_numerical_t_t_t___board.html#a5dd30186b050ceac8cae5ac4905f9c29" title="Returns available odd numbers (for Player 1)." alt="" coords="253,88,398,147"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="126,219,242,156,254,153,250,156,245,161,129,223"/>
+<area shape="rect" id="Node000004" href="$class_board.html#a117f2e61fdb7deccca333bbbc9c62d3a" title="Return a copy of the current board as a 2D vector." alt="" coords="244,171,407,197"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="162,218,250,200,246,203,164,223"/>
+<area shape="rect" id="Node000005" href="$class_player.html#a508617eddfae8915d098102d480fc888" title="Get a pointer to the game board." alt="" coords="253,221,398,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="195,232,240,234,235,236,197,237"/>
+<area shape="rect" id="Node000006" href="$class_player.html#aed2af19790ba73190e3ebeea589518e1" title="Get the player&#39;s name." alt="" coords="264,272,387,299"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="163,246,251,267,246,269,163,251"/>
+<area shape="rect" id="Node000007" href="$class_player.html#af56f0bf98c0423a3a75b0848607d03a4" title="Get the player&#39;s symbol." alt="" coords="259,323,392,349"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="124,246,179,276,245,308,263,317,258,317,243,313,177,281,124,251"/>
+<area shape="rect" id="Node000008" href="$class_player.html#a2df3bd299bf7aecfa2275ec6902a60f8" title="Get player type (e.g., &#39;H&#39; or &#39;C&#39;)." alt="" coords="267,373,384,400"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="114,246,168,301,205,332,245,359,258,368,253,367,242,364,202,336,165,305,113,251"/>
+</map>

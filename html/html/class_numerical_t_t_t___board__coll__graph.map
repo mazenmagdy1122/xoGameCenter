@@ -1,0 +1,5 @@
+<map id="NumericalTTT_Board" name="NumericalTTT_Board">
+<area shape="rect" id="Node000001" title="Represents a board where players place numbers to sum to 15." alt="" coords="5,80,151,107"/>
+<area shape="rect" id="Node000002" href="$class_board.html" title=" " alt="" coords="26,5,130,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,46,81,80,75,79,76,50"/>
+</map>

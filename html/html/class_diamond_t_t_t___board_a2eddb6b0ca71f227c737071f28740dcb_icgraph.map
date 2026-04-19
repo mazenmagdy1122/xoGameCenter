@@ -1,0 +1,8 @@
+<map id="DiamondTTT_Board::is_win" name="DiamondTTT_Board::is_win">
+<area shape="rect" id="Node000001" title="Checks if the player has won (formed specific patterns)." alt="" coords="471,13,654,40"/>
+<area shape="rect" id="Node000002" href="$class_diamond_t_t_t___board.html#a5e242e4211cf5540d9a0ec1000b2672a" title="Checks if the game is over." alt="" coords="5,5,184,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="455,29,184,29,184,24,456,24"/>
+<area shape="rect" id="Node000003" href="$class_diamond_t_t_t___board.html#acfb740eb8463a7df46907b9584e1a6ac" title="Checks for a draw condition." alt="" coords="232,39,423,65"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="458,38,424,44,423,39,453,38"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="213,40,184,39,184,34,219,40"/>
+</map>

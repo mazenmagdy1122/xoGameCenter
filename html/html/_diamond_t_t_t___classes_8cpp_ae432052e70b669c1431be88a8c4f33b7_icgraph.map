@@ -1,0 +1,20 @@
+<map id="checkWin" name="checkWin">
+<area shape="rect" id="Node000001" title=" " alt="" coords="707,68,787,95"/>
+<area shape="rect" id="Node000002" href="$_diamond_t_t_t___classes_8cpp.html#a99385536ef7230319f7a10a341b03c2a" title=" " alt="" coords="282,5,383,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="712,59,687,46,659,35,585,20,510,13,441,13,384,16,383,11,440,8,510,8,586,14,660,29,690,41,718,59"/>
+<area shape="rect" id="Node000004" href="$class_diamond_t_t_t___board.html#a2eddb6b0ca71f227c737071f28740dcb" title="Checks if the player has won (formed specific patterns)." alt="" coords="476,119,659,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="695,97,660,109,620,121,619,115,659,104,690,98"/>
+<area shape="rect" id="Node000007" href="$_diamond_t_t_t___classes_8cpp.html#a1339d22914dae182a292967f5cf68c7b" title=" " alt="" coords="532,68,603,95"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="689,82,604,84,603,79,694,81"/>
+<area shape="rect" id="Node000003" href="$class_diamond_t_t_t___u_i.html#a0ef2006311ffe7e5026ad66b1c87c19c" title="Gets a valid move from the player." alt="" coords="5,5,189,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="264,20,190,21,188,16,268,17"/>
+<area shape="rect" id="Node000005" href="$class_diamond_t_t_t___board.html#a5e242e4211cf5540d9a0ec1000b2672a" title="Checks if the game is over." alt="" coords="8,136,186,179"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="492,148,428,160,302,166,187,164,187,159,302,160,428,155,486,149"/>
+<area shape="rect" id="Node000006" href="$class_diamond_t_t_t___board.html#acfb740eb8463a7df46907b9584e1a6ac" title="Checks for a draw condition." alt="" coords="237,119,428,145"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="457,132,429,135,428,129,463,132"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="218,144,187,150,186,145,224,144"/>
+<area shape="poly" id="edge8_Node000007_Node000002" title=" " alt="" coords="515,69,383,35,384,29,520,68"/>
+<area shape="poly" id="edge10_Node000007_Node000007" title=" " alt="" coords="597,52,588,49,568,47,549,49,539,53,537,59,542,69,537,67,531,59,535,50,548,43,568,41,589,44,602,53"/>
+<area shape="rect" id="Node000008" href="$class_word_t_t_t___u_i.html#ad9259f913cd660f0b7238ec1fec58da9" title="Ask the user (or AI) to make a move." alt="" coords="252,68,413,95"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="514,82,414,84,413,79,519,81"/>
+</map>

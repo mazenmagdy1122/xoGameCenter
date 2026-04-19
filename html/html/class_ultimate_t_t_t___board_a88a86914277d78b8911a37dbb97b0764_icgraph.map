@@ -1,0 +1,8 @@
+<map id="UltimateTTT_Board::is_win" name="UltimateTTT_Board::is_win">
+<area shape="rect" id="Node000001" title="Checks if the main board is won." alt="" coords="388,5,531,48"/>
+<area shape="rect" id="Node000002" href="$class_ultimate_t_t_t___board.html#a146c39d77c2df2fe02963f48c53e00ec" title="Checks if game is over." alt="" coords="5,5,149,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="370,24,340,25,197,25,149,27,149,21,197,20,340,20,375,23"/>
+<area shape="rect" id="Node000003" href="$class_ultimate_t_t_t___board.html#aeb3070d96dc377c6f67d9b91a5982927" title="Checks for draw." alt="" coords="197,35,340,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="375,40,341,48,340,42,370,40"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="178,43,149,40,149,35,184,42"/>
+</map>

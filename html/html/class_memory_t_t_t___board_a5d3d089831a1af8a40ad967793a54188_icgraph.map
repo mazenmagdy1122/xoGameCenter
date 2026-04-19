@@ -1,0 +1,5 @@
+<map id="MemoryTTT_Board::is_draw" name="MemoryTTT_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for draw." alt="" coords="227,13,413,40"/>
+<area shape="rect" id="Node000002" href="$class_memory_t_t_t___board.html#a099145c23da51bca3738af98709ddebc" title="Checks if game is over." alt="" coords="5,5,179,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,27,179,29,179,24,214,26"/>
+</map>

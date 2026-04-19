@@ -1,0 +1,8 @@
+<map id="MemoryTTT_Board::is_win" name="MemoryTTT_Board::is_win">
+<area shape="rect" id="Node000001" title="Checks for a win based on the internal (hidden) state." alt="" coords="461,13,639,40"/>
+<area shape="rect" id="Node000002" href="$class_memory_t_t_t___board.html#a099145c23da51bca3738af98709ddebc" title="Checks if game is over." alt="" coords="5,5,179,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="445,29,179,29,179,24,446,24"/>
+<area shape="rect" id="Node000003" href="$class_memory_t_t_t___board.html#a5d3d089831a1af8a40ad967793a54188" title="Checks for draw." alt="" coords="227,39,413,65"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="448,38,414,44,413,39,443,38"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="209,40,179,39,179,34,214,40"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="MisereTTT_Board::is_draw" name="MisereTTT_Board::is_draw">
+<area shape="rect" id="Node000001" title="Checks for draw." alt="" coords="219,13,397,40"/>
+<area shape="rect" id="Node000002" href="$class_misere_t_t_t___board.html#a5a2f0461007918cda5a5e7fcb9eaf5f4" title="Checks if game is over (loss or draw)." alt="" coords="5,5,171,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,27,171,29,171,24,206,26"/>
+</map>

@@ -1,0 +1,8 @@
+<map id="check_word_at_position" name="check_word_at_position">
+<area shape="rect" id="Node000001" title=" " alt="" coords="215,43,376,69"/>
+<area shape="rect" id="Node000002" href="$class_word_t_t_t___u_i.html#ad9259f913cd660f0b7238ec1fec58da9" title="Ask the user (or AI) to make a move." alt="" coords="5,5,167,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,40,165,35,165,30,205,39"/>
+<area shape="rect" id="Node000003" href="$_word_t_t_t___classes_8cpp.html#acc70167a0e90f23f14b78b2f6b262d9a" title=" " alt="" coords="51,80,121,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="205,72,122,90,121,85,200,73"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="120,65,109,61,86,59,64,61,52,65,49,71,55,80,50,79,44,71,49,62,63,55,86,53,111,56,126,65"/>
+</map>
